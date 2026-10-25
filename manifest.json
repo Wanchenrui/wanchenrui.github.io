@@ -1,0 +1,365 @@
+{
+  "version": {
+    "commit": "local",
+    "builtAt": "2026-10-25T05:41:54.728Z",
+    "variant": "astro-source"
+  },
+  "files": {
+    ".nojekyll": {
+      "bytes": 1,
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b"
+    },
+    "404.html": {
+      "bytes": 4438,
+      "sha256": "787dbf157b2f6941e7f4521631d9eccaf93f6e354b07edfdd22b07700737a2cc"
+    },
+    "_astro/Base.BBUMGow9.css": {
+      "bytes": 44571,
+      "sha256": "ef88b3e3c769589b9088a8357ea28ee55bb4e25d32b2373dac2919839546d318"
+    },
+    "_astro/Base.astro_astro_type_script_index_0_lang.DE3dBRBM.js": {
+      "bytes": 9853,
+      "sha256": "561b2dbdcce0c0c8ac140025c6f19cfeccb436e25a940c64e45a67b03b41859f"
+    },
+    "_astro/KaTeX_AMS-Regular.BQhdFMY1.woff2": {
+      "bytes": 28076,
+      "sha256": "0cdd387c9590a1a9f9794560022dbb59654a7d86f187aa0c81495ad42d3a7308"
+    },
+    "_astro/KaTeX_AMS-Regular.DMm9YOAa.woff": {
+      "bytes": 33516,
+      "sha256": "30da91e84c893f875e252689faebdc590b2871145e8adc7f9a9d4dbd8ce0b251"
+    },
+    "_astro/KaTeX_AMS-Regular.DRggAlZN.ttf": {
+      "bytes": 63632,
+      "sha256": "68534840bcfdd2bffb6f0e8deb48684dd01e7f04ea2813267577afb906de1d13"
+    },
+    "_astro/KaTeX_Caligraphic-Bold.ATXxdsX0.ttf": {
+      "bytes": 12368,
+      "sha256": "07d8e303ce4fc12b4bb54f1004170dd190a1f3db45d400fe68060df3e0897268"
+    },
+    "_astro/KaTeX_Caligraphic-Bold.BEiXGLvX.woff": {
+      "bytes": 7716,
+      "sha256": "1ae6bd7475590e97e7f145a89e09ccde322f7a6bc0b91607b1c8b8ee28290fed"
+    },
+    "_astro/KaTeX_Caligraphic-Bold.Dq_IR9rO.woff2": {
+      "bytes": 6912,
+      "sha256": "de7701e42cf1f4cf0b766c03fb27977207eee2f4fd5d76fa82188406da43ea4c"
+    },
+    "_astro/KaTeX_Caligraphic-Regular.CTRA-rTL.woff": {
+      "bytes": 7656,
+      "sha256": "3398dd02302557a793f2863f88e02d96ce10df2abffa07c8e9fa90775116e65c"
+    },
+    "_astro/KaTeX_Caligraphic-Regular.Di6jR-x-.woff2": {
+      "bytes": 6908,
+      "sha256": "5d53e70ad607c2352162dec9e0923fb54ecdafaccbf604cd8dcf7d00facb989b"
+    },
+    "_astro/KaTeX_Caligraphic-Regular.wX97UBjC.ttf": {
+      "bytes": 12344,
+      "sha256": "ed0b74372feefcbb9c0666b2e210da37b7e49fa7fbbf3eeb11db5f693dacfbb7"
+    },
+    "_astro/KaTeX_Fraktur-Bold.BdnERNNW.ttf": {
+      "bytes": 19584,
+      "sha256": "9163df9c7122432e6495b4229fa9071cf9ae86a758ae5efc4924ec2e1a6dbce1"
+    },
+    "_astro/KaTeX_Fraktur-Bold.BsDP51OF.woff": {
+      "bytes": 13296,
+      "sha256": "9be7ceb88004ab8ad124082246fbfcca4091e36385d4ec6ed1df67375dad50fb"
+    },
+    "_astro/KaTeX_Fraktur-Bold.CL6g_b3V.woff2": {
+      "bytes": 11348,
+      "sha256": "74444efd593c005e3f4573b44524704c0af0a937fe911cca9e94068d0d140d3f"
+    },
+    "_astro/KaTeX_Fraktur-Regular.CB_wures.ttf": {
+      "bytes": 19572,
+      "sha256": "1e6f9579e90e2cac37f8f60a597c436e075c114385652b7cbeb0dec0421291b3"
+    },
+    "_astro/KaTeX_Fraktur-Regular.CTYiF6lA.woff2": {
+      "bytes": 11316,
+      "sha256": "51814d270d06ff0255dba0799994fa4d8c84d11f09951d47595f4abb1f3602dc"
+    },
+    "_astro/KaTeX_Fraktur-Regular.Dxdc4cR9.woff": {
+      "bytes": 13208,
+      "sha256": "5e28753be717dac97f559f49bc10be9cf3c124ddcabda6659d11cb68febc6463"
+    },
+    "_astro/KaTeX_Main-Bold.Cx986IdX.woff2": {
+      "bytes": 25324,
+      "sha256": "0f60d1b897938ec918c8ce073092411baf9438f6739465693ff18b0f9d20b021"
+    },
+    "_astro/KaTeX_Main-Bold.Jm3AIy58.woff": {
+      "bytes": 29912,
+      "sha256": "c76c5d696297d51b9cb1639c7da4334f0e7dec81b42b11213b5e25ef671bb822"
+    },
+    "_astro/KaTeX_Main-Bold.waoOVXN0.ttf": {
+      "bytes": 51336,
+      "sha256": "138ac28d1663b3037e9c5f52371fa5c63d8324f4a38d22cd573e6ea3a3fd0cf8"
+    },
+    "_astro/KaTeX_Main-BoldItalic.DxDJ3AOS.woff2": {
+      "bytes": 16780,
+      "sha256": "99cd42a3c072d918f2f44984a807cf7aa16e13545fd0875fc07c6c65f99e715b"
+    },
+    "_astro/KaTeX_Main-BoldItalic.DzxPMmG6.ttf": {
+      "bytes": 32968,
+      "sha256": "70ee1f64a20f2048c21940ef46d0144fd215baa953ca69afd1e31e98544f708f"
+    },
+    "_astro/KaTeX_Main-BoldItalic.SpSLRI95.woff": {
+      "bytes": 19412,
+      "sha256": "a6f7ec0d846ac7ad975adb8959c37ed49b94acbc4ae436db9ce9e20287e4a64c"
+    },
+    "_astro/KaTeX_Main-Italic.3WenGoN9.ttf": {
+      "bytes": 33580,
+      "sha256": "0d85ae7cc30f23790a7f1a58c4a112fdca8aae769b6ba11429af1d98b1b6cb3a"
+    },
+    "_astro/KaTeX_Main-Italic.BMLOBm91.woff": {
+      "bytes": 19676,
+      "sha256": "f1d6ef86f3b11a528bd5185199bd2443ecb2b0dead96d88674b5a2c12be24bdf"
+    },
+    "_astro/KaTeX_Main-Italic.NWA7e6Wa.woff2": {
+      "bytes": 16988,
+      "sha256": "97479ca6cce906abc961ecac96faa5f9ca2e61b8e7670d475826bcdee9a7c267"
+    },
+    "_astro/KaTeX_Main-Regular.B22Nviop.woff2": {
+      "bytes": 26272,
+      "sha256": "c2342cd8b869e01752a9321dc17213fc40d4d04c79688c1d43f2cf316abd7866"
+    },
+    "_astro/KaTeX_Main-Regular.Dr94JaBh.woff": {
+      "bytes": 30772,
+      "sha256": "c6368d87e8a1a3a5d337623d83d8dc4b868f242a9ad476237d6f8d1e0f168cdc"
+    },
+    "_astro/KaTeX_Main-Regular.ypZvNtVU.ttf": {
+      "bytes": 53580,
+      "sha256": "d0332f52868370fd83ae7fa46470f90c8f2eab2fcf12bc4f88080b340c95a830"
+    },
+    "_astro/KaTeX_Math-BoldItalic.B3XSjfu4.ttf": {
+      "bytes": 31196,
+      "sha256": "f9377ab0271cda59af24bcffbd46a4d0c8a3572ffafdbb38de2ad5ea7b0d5ee5"
+    },
+    "_astro/KaTeX_Math-BoldItalic.CZnvNsCZ.woff2": {
+      "bytes": 16400,
+      "sha256": "dc47344dbb6cb5b655c8460d561f4df5f501b90c804ad3c6cec65fe322351ab1"
+    },
+    "_astro/KaTeX_Math-BoldItalic.iY-2wyZ7.woff": {
+      "bytes": 18668,
+      "sha256": "850c0af5c2238497febaf5e461d880bf458c341f42f4f330f1b1ab5698b1998e"
+    },
+    "_astro/KaTeX_Math-Italic.DA0__PXp.woff": {
+      "bytes": 18748,
+      "sha256": "8a8d244581371912b8f3f5a23e2437cb2a59cd9bcaebb0346e722c05737a2571"
+    },
+    "_astro/KaTeX_Math-Italic.flOr_0UB.ttf": {
+      "bytes": 31308,
+      "sha256": "08ce98e51b04d58945a301e639e02b6998af29fdfd61a7b8afdd07bbfc479d4a"
+    },
+    "_astro/KaTeX_Math-Italic.t53AETM-.woff2": {
+      "bytes": 16440,
+      "sha256": "7af58c5ec8f132a2ddde9027c6d7814decce4d3b822a11192a42a20e2e973264"
+    },
+    "_astro/KaTeX_SansSerif-Bold.CFMepnvq.ttf": {
+      "bytes": 24504,
+      "sha256": "1ece03f79f95277d57dc7f6b435a74e1379b0d46104a8530286b60ff49369ea0"
+    },
+    "_astro/KaTeX_SansSerif-Bold.D1sUS0GD.woff2": {
+      "bytes": 12216,
+      "sha256": "e99ae51144bf1232efcc1bfe5add36262c6866b0faab24fa75740e1b98577a62"
+    },
+    "_astro/KaTeX_SansSerif-Bold.DbIhKOiC.woff": {
+      "bytes": 14408,
+      "sha256": "ece03cfd83e22c212cdef66feb8442d25a083beb988db3f1883f3f9738d750ba"
+    },
+    "_astro/KaTeX_SansSerif-Italic.C3H0VqGB.woff2": {
+      "bytes": 12028,
+      "sha256": "00b26ac825e2095056396e0553b8ac26d3f8ad158c3826e28b4c45b385c4714a"
+    },
+    "_astro/KaTeX_SansSerif-Italic.DN2j7dab.woff": {
+      "bytes": 14112,
+      "sha256": "91ee67500cc0129aa0ace3ac5c61ff1692102f0f31d02b69347fba35dcb75bf2"
+    },
+    "_astro/KaTeX_SansSerif-Italic.YYjJ1zSn.ttf": {
+      "bytes": 22364,
+      "sha256": "3931dd81faed86ba021bb2bbdc36f5bed9a38d6b4f4077aca59b265aa1b02083"
+    },
+    "_astro/KaTeX_SansSerif-Regular.BNo7hRIc.ttf": {
+      "bytes": 19436,
+      "sha256": "f36ea897e19f4a2e571d1e900e4e3710e438deb05a842486045ba0a3e616a4ad"
+    },
+    "_astro/KaTeX_SansSerif-Regular.CS6fqUqJ.woff": {
+      "bytes": 12316,
+      "sha256": "11e4dc8a6471ff6d6ee561d53d10fde8f7489e798257ff449c5d37c197435605"
+    },
+    "_astro/KaTeX_SansSerif-Regular.DDBCnlJ7.woff2": {
+      "bytes": 10344,
+      "sha256": "68e8c73ef42afd3ccec58bf0fba302cce448938e7fc020a5e31f8a952eee1342"
+    },
+    "_astro/KaTeX_Script-Regular.C5JkGWo-.ttf": {
+      "bytes": 16648,
+      "sha256": "1c67f068fea8bb09bf099c088b1cf64bd27516a6e07f4684344873564bb66a67"
+    },
+    "_astro/KaTeX_Script-Regular.D3wIWfF6.woff2": {
+      "bytes": 9644,
+      "sha256": "036d4e95149b69ff9bcc0cd55771efeb25ffa3947293e69acd78d5ac328c684b"
+    },
+    "_astro/KaTeX_Script-Regular.D5yQViql.woff": {
+      "bytes": 10588,
+      "sha256": "d96cdf2b3bdd4d64a8fd5f74a4c467f123a8a73931cd435889f08ffaf9bf947a"
+    },
+    "_astro/KaTeX_Size1-Regular.C195tn64.woff": {
+      "bytes": 6496,
+      "sha256": "c943cc986384f59e86bea5fd7dc50a9c4dfe567a7c05eb40d6790720dead97c9"
+    },
+    "_astro/KaTeX_Size1-Regular.Dbsnue_I.ttf": {
+      "bytes": 12228,
+      "sha256": "95b6d2f1a50173bfedb8c63e1d1c99b10427d0a4df4201cb44513b226951a22b"
+    },
+    "_astro/KaTeX_Size1-Regular.mCD8mA8B.woff2": {
+      "bytes": 5468,
+      "sha256": "6b47c40166b6dbe21a5dfca7718413f2147fd2399be1ba605d8ad39cedf25dfe"
+    },
+    "_astro/KaTeX_Size2-Regular.B7gKUWhC.ttf": {
+      "bytes": 11508,
+      "sha256": "a6b2099fb555c60e3a0db3a08842ebf1d732c6eb4e4bf44913613bed4fc4e39b"
+    },
+    "_astro/KaTeX_Size2-Regular.Dy4dx90m.woff2": {
+      "bytes": 5208,
+      "sha256": "d04c54219f9eaec6d4d4fd42dfb28785975a4794d6b2fc71e566b9cd6db842dd"
+    },
+    "_astro/KaTeX_Size2-Regular.oD1tc_U0.woff": {
+      "bytes": 6188,
+      "sha256": "2014c523c3210bcc166648c4d4cc57f05b747df07a24277bf71c51e67dc79e3d"
+    },
+    "_astro/KaTeX_Size3-Regular.CTq5MqoE.woff": {
+      "bytes": 4420,
+      "sha256": "6ab6b62e9b62dae2c00dd90f791bd10950be0ecc3490d7d6045f51c2e8fe0949"
+    },
+    "_astro/KaTeX_Size3-Regular.DgpXs0kz.ttf": {
+      "bytes": 7588,
+      "sha256": "500e04d54f0d51666332c9d2089aa803be22aa878eca539e59fa53c6e522b082"
+    },
+    "_astro/KaTeX_Size3-Regular.gV2CO0n9.woff2": {
+      "bytes": 3624,
+      "sha256": "73d591271b1604960cb10bb90fee021670af7297017e0e98480b332d11f51995"
+    },
+    "_astro/KaTeX_Size4-Regular.BF-4gkZK.woff": {
+      "bytes": 5980,
+      "sha256": "99f9c6750b489c9462bf04900bd3f939df9b829339daaaaa99ef5495cdddea58"
+    },
+    "_astro/KaTeX_Size4-Regular.DWFBv043.ttf": {
+      "bytes": 10364,
+      "sha256": "c647367d1dd4e162468717d020e1fc0f1dc5c26ebfdffbe55261713bf88c5877"
+    },
+    "_astro/KaTeX_Size4-Regular.Dl5lxZxV.woff2": {
+      "bytes": 4928,
+      "sha256": "a4af7d414440a1c1790825cfb700cf9cf43b0f2c4b04f0ebc523011ad9853ec0"
+    },
+    "_astro/KaTeX_Typewriter-Regular.C0xS9mPB.woff": {
+      "bytes": 16028,
+      "sha256": "e14fed02b1aba7ce9f5afd5844b5d0321b22351febc720e0de8b8723527609f7"
+    },
+    "_astro/KaTeX_Typewriter-Regular.CO6r4hn1.woff2": {
+      "bytes": 13568,
+      "sha256": "71d517d67827787cfabdf186914cc3358eda539e37931941f2b2fd4a21f68c0b"
+    },
+    "_astro/KaTeX_Typewriter-Regular.D3Ib7_Hf.ttf": {
+      "bytes": 27556,
+      "sha256": "f01f3e87d9c6a61c0c081ceb577abd864eb00a612f7ac1620dd6915fad2ef5aa"
+    },
+    "about/index.html": {
+      "bytes": 5389,
+      "sha256": "647e4d0a95b5f8ecc7333290f9027996be61c067fc6db522636bc7ab05ac31a6"
+    },
+    "favicon.svg": {
+      "bytes": 177,
+      "sha256": "0ae36cf52e5d4641909a4e15ca4fe6c7949b38a648096a9b49afe4924dd232fd"
+    },
+    "images/control-timing.svg": {
+      "bytes": 1046,
+      "sha256": "5e74b09551df133523ec3342f713bc89db54ea9dd5a04af3caac766d584567cd"
+    },
+    "index.html": {
+      "bytes": 10306,
+      "sha256": "f44aeb2aa7493cd4973d7ac20a7030d7c4c7869c4e84f5556f570a5f5298530f"
+    },
+    "lab/index.html": {
+      "bytes": 8450,
+      "sha256": "f44d628fd5af7fff938048702580608b343a42228e92d552d58b4511381e0023"
+    },
+    "notes/ai-review-evidence/index.html": {
+      "bytes": 10232,
+      "sha256": "6f321a0c794a31cb6f59a0313ea337e7a88085d2abe0cfc57239b51a98f07820"
+    },
+    "notes/architecture-boundaries/index.html": {
+      "bytes": 9909,
+      "sha256": "62c753290d32c7ff100bb77f45e0f2c6eae809526a9c6dac570b6e681756aa66"
+    },
+    "notes/index.html": {
+      "bytes": 7588,
+      "sha256": "e8d2d8285da314bb1f184dffc6be5a63df535655c3c90ccd6c6017537a22d6ef"
+    },
+    "notes/lab-format-reference/index.html": {
+      "bytes": 16306,
+      "sha256": "f54f75647313414c055422becfe3fafd083358098bcd8628f62a454750a18863"
+    },
+    "notes/power-evidence-chain/index.html": {
+      "bytes": 8884,
+      "sha256": "5134445939548f40e2e97bb8558a1208ffc33b08d019f040e44cddfa60d4fa25"
+    },
+    "notes/pwm-timing-budget/index.html": {
+      "bytes": 10147,
+      "sha256": "c8374148f00735b0d464779dc7743245a9d2a46834d05db46fc322244d3311ff"
+    },
+    "notes/topic/ai/index.html": {
+      "bytes": 5099,
+      "sha256": "699236364e72234c3eef5a5731b0bb0de218d78d2be05468ffca9a1d0886a5cd"
+    },
+    "notes/topic/architecture/index.html": {
+      "bytes": 5147,
+      "sha256": "d86837eb8a9195c7e14a32d34f32fe14b73fdd17a4d5f74d0a1f22119edf186f"
+    },
+    "notes/topic/embedded/index.html": {
+      "bytes": 5118,
+      "sha256": "9dd754008f7074f1d6ec94adcd8c102075b83ed7c89e1fa2f63f4cefc9433c88"
+    },
+    "notes/topic/power/index.html": {
+      "bytes": 5695,
+      "sha256": "75fe49decf03727c639dc43b2d3fe8c5d595ae6acce662e27085c2f9b9222145"
+    },
+    "privacy/index.html": {
+      "bytes": 5408,
+      "sha256": "baa68bda13f789f286e7765cf9474406605432e920cffa20eb6a8ced3d92bba4"
+    },
+    "projects/index.html": {
+      "bytes": 5575,
+      "sha256": "10a9057b53926b904a164e69ef63719ecbfb729a63755ef8b261ba5016fcbb42"
+    },
+    "projects/powerscope/index.html": {
+      "bytes": 6454,
+      "sha256": "185223e9398edac43fe095e18835ff9ef70c634dfae4b127bbea665b6030b174"
+    },
+    "robots.txt": {
+      "bytes": 26,
+      "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+    },
+    "rss.xml": {
+      "bytes": 319,
+      "sha256": "9b37149480e2be26fb4d730116ebc2996887d1084ec4fecf790f2de852d9c35d"
+    },
+    "search.json": {
+      "bytes": 13009,
+      "sha256": "3abb4f69b2f4ed4396f0ddb0a69b56ef6ced9ae7ce40c014d9fc340fa96248b0"
+    },
+    "sitemap.xml": {
+      "bytes": 107,
+      "sha256": "68ab08991efaca902bcb8a6518106d8b29964c5651f39abbb7eb7c9713ca2770"
+    },
+    "social-card.png": {
+      "bytes": 50446,
+      "sha256": "276be352345c08985e2a9c24c82795f68ad738f869d517a84a0e6fe6bfa1359f"
+    },
+    "social-card.svg": {
+      "bytes": 1156,
+      "sha256": "3a21e066c70e6a77c326e3dea299cbbba2717c1a254e47e053dbb5b062c6dbf3"
+    },
+    "version.json": {
+      "bytes": 80,
+      "sha256": "bae33a5c5c82cc465e19c2212072117e191ac7f27adbd62ab3bff6e87ebcedde"
+    }
+  }
+}
